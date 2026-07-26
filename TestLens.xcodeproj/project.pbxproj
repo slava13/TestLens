@@ -1,0 +1,613 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* TestLensCore in Frameworks */ = {isa = PBXBuildFile; productRef = A10000000000000000000003 /* TestLensCore */; };
+		A10000000000000000000004 /* TestLensCore in Frameworks */ = {isa = PBXBuildFile; productRef = A10000000000000000000005 /* TestLensCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		45D96F4E301515CA00EC4059 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 45D96F38301515C800EC4059 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 45D96F3F301515C800EC4059;
+			remoteInfo = TestLens;
+		};
+		45D96F58301515CA00EC4059 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 45D96F38301515C800EC4059 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 45D96F3F301515C800EC4059;
+			remoteInfo = TestLens;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		45D96F40301515C800EC4059 /* TestLens.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TestLens.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		45D96F4D301515CA00EC4059 /* TestLensTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TestLensTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		45D96F57301515CA00EC4059 /* TestLensUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TestLensUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A20000000000000000000001 /* Exceptions for "TestLens" folder in "TestLens" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 45D96F3F301515C800EC4059 /* TestLens */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		45D96F42301515C800EC4059 /* TestLens */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A20000000000000000000001 /* Exceptions for "TestLens" folder in "TestLens" target */,
+			);
+			path = TestLens;
+			sourceTree = "<group>";
+		};
+		45D96F50301515CA00EC4059 /* TestLensTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TestLensTests;
+			sourceTree = "<group>";
+		};
+		45D96F5A301515CA00EC4059 /* TestLensUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TestLensUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		45D96F3D301515C800EC4059 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* TestLensCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		45D96F4A301515CA00EC4059 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000004 /* TestLensCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		45D96F54301515CA00EC4059 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		45D96F37301515C800EC4059 = {
+			isa = PBXGroup;
+			children = (
+				45D96F42301515C800EC4059 /* TestLens */,
+				45D96F50301515CA00EC4059 /* TestLensTests */,
+				45D96F5A301515CA00EC4059 /* TestLensUITests */,
+				45D96F41301515C800EC4059 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		45D96F41301515C800EC4059 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				45D96F40301515C800EC4059 /* TestLens.app */,
+				45D96F4D301515CA00EC4059 /* TestLensTests.xctest */,
+				45D96F57301515CA00EC4059 /* TestLensUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		45D96F3F301515C800EC4059 /* TestLens */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 45D96F61301515CA00EC4059 /* Build configuration list for PBXNativeTarget "TestLens" */;
+			buildPhases = (
+				45D96F3C301515C800EC4059 /* Sources */,
+				45D96F3D301515C800EC4059 /* Frameworks */,
+				45D96F3E301515C800EC4059 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				45D96F42301515C800EC4059 /* TestLens */,
+			);
+			name = TestLens;
+			packageProductDependencies = (
+				A10000000000000000000003 /* TestLensCore */,
+			);
+			productName = TestLens;
+			productReference = 45D96F40301515C800EC4059 /* TestLens.app */;
+			productType = "com.apple.product-type.application";
+		};
+		45D96F4C301515CA00EC4059 /* TestLensTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 45D96F64301515CA00EC4059 /* Build configuration list for PBXNativeTarget "TestLensTests" */;
+			buildPhases = (
+				45D96F49301515CA00EC4059 /* Sources */,
+				45D96F4A301515CA00EC4059 /* Frameworks */,
+				45D96F4B301515CA00EC4059 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				45D96F4F301515CA00EC4059 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				45D96F50301515CA00EC4059 /* TestLensTests */,
+			);
+			name = TestLensTests;
+			packageProductDependencies = (
+				A10000000000000000000005 /* TestLensCore */,
+			);
+			productName = TestLensTests;
+			productReference = 45D96F4D301515CA00EC4059 /* TestLensTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		45D96F56301515CA00EC4059 /* TestLensUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 45D96F67301515CA00EC4059 /* Build configuration list for PBXNativeTarget "TestLensUITests" */;
+			buildPhases = (
+				45D96F53301515CA00EC4059 /* Sources */,
+				45D96F54301515CA00EC4059 /* Frameworks */,
+				45D96F55301515CA00EC4059 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				45D96F59301515CA00EC4059 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				45D96F5A301515CA00EC4059 /* TestLensUITests */,
+			);
+			name = TestLensUITests;
+			packageProductDependencies = (
+			);
+			productName = TestLensUITests;
+			productReference = 45D96F57301515CA00EC4059 /* TestLensUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		45D96F38301515C800EC4059 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					45D96F3F301515C800EC4059 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					45D96F4C301515CA00EC4059 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 45D96F3F301515C800EC4059;
+					};
+					45D96F56301515CA00EC4059 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 45D96F3F301515C800EC4059;
+					};
+				};
+			};
+			buildConfigurationList = 45D96F3B301515C800EC4059 /* Build configuration list for PBXProject "TestLens" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 45D96F37301515C800EC4059;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A10000000000000000000002 /* XCLocalSwiftPackageReference "TestLensCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 45D96F41301515C800EC4059 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				45D96F3F301515C800EC4059 /* TestLens */,
+				45D96F4C301515CA00EC4059 /* TestLensTests */,
+				45D96F56301515CA00EC4059 /* TestLensUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		45D96F3E301515C800EC4059 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		45D96F4B301515CA00EC4059 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		45D96F55301515CA00EC4059 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		45D96F3C301515C800EC4059 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		45D96F49301515CA00EC4059 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		45D96F53301515CA00EC4059 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		45D96F4F301515CA00EC4059 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 45D96F3F301515C800EC4059 /* TestLens */;
+			targetProxy = 45D96F4E301515CA00EC4059 /* PBXContainerItemProxy */;
+		};
+		45D96F59301515CA00EC4059 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 45D96F3F301515C800EC4059 /* TestLens */;
+			targetProxy = 45D96F58301515CA00EC4059 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		45D96F5F301515CA00EC4059 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		45D96F60301515CA00EC4059 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		45D96F62301515CA00EC4059 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TestLens/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = slava.TestLens;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		45D96F63301515CA00EC4059 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TestLens/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = slava.TestLens;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		45D96F65301515CA00EC4059 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = slava.TestLensTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TestLens.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TestLens";
+			};
+			name = Debug;
+		};
+		45D96F66301515CA00EC4059 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = slava.TestLensTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TestLens.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TestLens";
+			};
+			name = Release;
+		};
+		45D96F68301515CA00EC4059 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = slava.TestLensUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = TestLens;
+			};
+			name = Debug;
+		};
+		45D96F69301515CA00EC4059 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = slava.TestLensUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = TestLens;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		45D96F3B301515C800EC4059 /* Build configuration list for PBXProject "TestLens" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				45D96F5F301515CA00EC4059 /* Debug */,
+				45D96F60301515CA00EC4059 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		45D96F61301515CA00EC4059 /* Build configuration list for PBXNativeTarget "TestLens" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				45D96F62301515CA00EC4059 /* Debug */,
+				45D96F63301515CA00EC4059 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		45D96F64301515CA00EC4059 /* Build configuration list for PBXNativeTarget "TestLensTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				45D96F65301515CA00EC4059 /* Debug */,
+				45D96F66301515CA00EC4059 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		45D96F67301515CA00EC4059 /* Build configuration list for PBXNativeTarget "TestLensUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				45D96F68301515CA00EC4059 /* Debug */,
+				45D96F69301515CA00EC4059 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A10000000000000000000002 /* XCLocalSwiftPackageReference "TestLensCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = TestLensCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A10000000000000000000003 /* TestLensCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A10000000000000000000002 /* XCLocalSwiftPackageReference "TestLensCore" */;
+			productName = TestLensCore;
+		};
+		A10000000000000000000005 /* TestLensCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A10000000000000000000002 /* XCLocalSwiftPackageReference "TestLensCore" */;
+			productName = TestLensCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 45D96F38301515C800EC4059 /* Project object */;
+}
